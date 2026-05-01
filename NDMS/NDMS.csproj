@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>signal.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Resources\IBMPlexSansArabic-Bold.ttf" />
+    <None Remove="Resources\IBMPlexSansArabic-ExtraLight.ttf" />
+    <None Remove="Resources\IBMPlexSansArabic-Light.ttf" />
+    <None Remove="Resources\IBMPlexSansArabic-Medium.ttf" />
+    <None Remove="Resources\IBMPlexSansArabic-Regular.ttf" />
+    <None Remove="Resources\IBMPlexSansArabic-SemiBold.ttf" />
+    <None Remove="Resources\IBMPlexSansArabic-Thin.ttf" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="signal.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\IBMPlexSansArabic-Bold.ttf" />
+    <EmbeddedResource Include="Resources\IBMPlexSansArabic-ExtraLight.ttf" />
+    <EmbeddedResource Include="Resources\IBMPlexSansArabic-Light.ttf" />
+    <EmbeddedResource Include="Resources\IBMPlexSansArabic-Medium.ttf" />
+    <EmbeddedResource Include="Resources\IBMPlexSansArabic-Regular.ttf" />
+    <EmbeddedResource Include="Resources\IBMPlexSansArabic-SemiBold.ttf" />
+    <EmbeddedResource Include="Resources\IBMPlexSansArabic-Thin.ttf" />
+  </ItemGroup>
+
+</Project>
